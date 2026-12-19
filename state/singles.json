@@ -4,11 +4,18 @@
     "set": "Manga Booster 01",
     "language": "EN",
     "count": 19,
-    "min": 107.19,
+    "min": 95.91,
     "median": 178.88,
     "max": 685.06,
-    "avg": 249.85,
+    "avg": 246.05,
     "samples": [
+      {
+        "title": "Dragon Ball Fusion World SB01 Manga Booster Energy Marker E-43 Silver English",
+        "price": 95.91,
+        "currency": "EUR",
+        "marketplace": "EBAY_NL",
+        "url": "https://www.ebay.nl/itm/128220116059?_skw=dragon+ball+energy+marker+E-43+silver+english&hash=item1dda83b45b:g:N2EAAeSwkZBq99J3&amdata=enc%3AAQAMAAABEDjpraP0y%2FlFjxwOn%2FEnhiKp1cIi%2FOg%2BkXPn9ml0bR14OcpTtxIT8aHUtfbwfmEqsZiT34mK1B8fNycHwWvk66%2Ftw0yjW523wXzJ9hlzlaXADvb8temD6v07i9SiKD9tlG%2BduIkeGOKySJXb%2BXOerU9ZcxHuR%2FOjSC%2F6RGWaZCJyAAbLZGSBHOr8ssONJ5tuqr0NrMBRhGX7jPsd%2BS%2BzCDdrhMSXV%2B%2BP0zpsxd0PbDF%2BrFOv9w2bFE4Jbs4CWPNjGg5zjun9IlsJzFFFLWHRvpO%2FfstgowncUm%2Fr1F99eZxT7ooyAdxGZvC8037iS1rINOmhvJBhHyC8AI02FzphctXi1RoI7Tv6d%2FvsormPBty%2F"
+      },
       {
         "title": "Dragon Ball Super Fusion World Energy Marker E-43 Silver Goku Bulma SB01",
         "price": 107.19,
@@ -36,16 +43,9 @@
         "currency": "EUR",
         "marketplace": "EBAY_DE",
         "url": "https://www.ebay.de/itm/336667258369?_skw=dragon+ball+energy+marker+E-43+silver+english&hash=item4e62eeae01:g:uPMAAeSwAotqRhvf"
-      },
-      {
-        "title": "Scratched Dragon Ball Fusion World Energy Marker Silver E-43",
-        "price": 153.91,
-        "currency": "GBP",
-        "marketplace": "EBAY_GB",
-        "url": "https://www.ebay.co.uk/itm/800440924366?_skw=dragon+ball+energy+marker+E-43+silver+english&hash=itemba5dff38ce:g:y3YAAeSw~oJqbU9R"
       }
     ],
-    "last_scraped": "2026-12-18T23:57:39.051413",
+    "last_scraped": "2026-12-19T04:46:07.477368",
     "pricecharting_url": "https://www.pricecharting.com/game/dragon-ball-fusion-world-energy-markers/energy-marker-silver-e-43"
   },
   "E-43-silver-JP": {
@@ -56,7 +56,7 @@
     "min": 73.5,
     "median": 173.55,
     "max": 2516.78,
-    "avg": 277.16,
+    "avg": 274.71,
     "samples": [
       {
         "title": "Fusion world Manga Booster Energy Marker E-43",
@@ -73,13 +73,6 @@
         "url": "https://www.ebay.co.uk/itm/257791134442?_skw=dragon+ball+energy+marker+E-43+japans&hash=item3c058c8aea:g:HIIAAeSwjO1qyWpt"
       },
       {
-        "title": "Bandai Son Goku Childhood & Bulma Energy Marker E-43 BGS 9.5 2025 ",
-        "price": 93.83,
-        "currency": "GBP",
-        "marketplace": "EBAY_GB",
-        "url": "https://www.ebay.co.uk/itm/307285951967?_skw=dragon+ball+energy+marker+E-43+japanese&hash=item478bab85df:g:0GUAAeSwDKVq-4LZ"
-      },
-      {
         "title": "Energy Marker E-43 | Bulma & Goku V.1 - Token | Dragon Ball ENG",
         "price": 100.0,
         "currency": "EUR",
@@ -92,9 +85,16 @@
         "currency": "GBP",
         "marketplace": "EBAY_GB",
         "url": "https://www.ebay.co.uk/itm/366421207498?_skw=dragon+ball+energy+marker+E-43+japanese&hash=item555067e9ca:g:~GoAAeSwwSZqDVO7"
+      },
+      {
+        "title": "Bandai Son Goku Childhood & Bulma Energy Marker E-43 BGS 9.5 2025 ",
+        "price": 112.83,
+        "currency": "EUR",
+        "marketplace": "EBAY_NL",
+        "url": "https://www.ebay.nl/itm/307285951967?_skw=dragon+ball+energy+marker+E-43+japanese&hash=item478bab85df:g:0GUAAeSwDKVq-4LZ"
       }
     ],
-    "last_scraped": "2026-12-18T23:57:48.968334",
+    "last_scraped": "2026-12-19T04:46:17.568991",
     "pricecharting_url": "https://www.pricecharting.com/game/dragon-ball-japanese-fusion-world-energy-markers/energy-marker-silver-e-43"
   },
   "E-46-silver-EN": {
@@ -119,14 +119,14 @@
         "price": 86.57,
         "currency": "EUR",
         "marketplace": "EBAY_NL",
-        "url": "https://www.ebay.nl/itm/318614119917?_skw=dragon+ball+energy+marker+E-46+silver+english&hash=item4a2ee1a5ed:g:2ewAAeSwK8xqXz0o&amdata=enc%3AAQAMAAABEDjpraP0y%2FlFjxwOn%2FEnhiKPvp6Z%2F4A6axeBTYM8Srzk8Or4ommYKp76cbaMpu3qBie%2FFVOEYCmu0rt0WtTfsrg%2FlvzdSt31akJF9hPA6pp4Y7GbZS1AvQcs8r2naLxBdO%2BDJDbhHcqbYlmrv%2FSM%2FRXDytHRi2jWuo28eoVwnjRXh2pNDE4N6tr2yzuW%2FjiMb0%2BaghVmGWhMyaJfm%2BirG%2B1PGcmBKJ9OmGLDEO9tTtdSCP%2F8pMQIsjqNvn7cPAM6nBWTrmrHGGcw8np2K6LNbtSfpgE51xNgfQA%2FjiB%2BiiODtun8e5RuKj--DvZd%2BQFPanGpBWWtQsbc2OBoHzWGECGfkWLO8MYK%2BngGTrmTW4OU"
+        "url": "https://www.ebay.nl/itm/318614119917?_skw=dragon+ball+energy+marker+E-46+silver+english&hash=item4a2ee1a5ed:g:2ewAAeSwK8xqXz0o&amdata=enc%3AAQAMAAABEDjpraP0y%2FlFjxwOn%2FEnhiKPvp6Z%2F4A6axeBTYM8Srzk8Or4ommYKp76cbaMpu3qBie%2FFVOEYCmu0rt0WtTfsrg%2FlvzdSt31akJF9hPA6pp4Y7GbZS1AvQcs8r2naLxBdO%2BDJDbhHcqbYlmrv%2FSM%2FRVqxOVpMzlb2yy0PlWYciTJaJhF5iP4c%2FNQymvuu7yeJvg6Y%2FhyhH0Y5kIuwwd72t%2BO7AB%2BGHweFYAxNk3rVUmAWKo4l%2BvecjjstQFKLc5oG6m1fFS89QgyyqdBlZDMN3pM314GCuw4ddZCCJuxA%2BQy9IxRIqb4fXnKJg%2Bh4MIs2ojd48%2BUAcp8ZPWWcdNr8x2XwDPWyzMf%2BqbDo3NSUa7u"
       },
       {
         "title": "Energy Marker E-46 Silver Manga Booster 01 Dragon Ball Super Card",
         "price": 104.03,
         "currency": "EUR",
         "marketplace": "EBAY_NL",
-        "url": "https://www.ebay.nl/itm/158037780642?_skw=dragon+ball+energy+marker+E-46+silver+english&hash=item24cbc928a2:g:8ugAAeSwuOVqQlkO&amdata=enc%3AAQAMAAABEDjpraP0y%2FlFjxwOn%2FEnhiK8ebVfTQGRELDtLBmuKMyjjBC%2BWeq0h1QfS1ZWpqOfJKdzxoC9x7RfQW5V3vUllFNmVnqs6y%2BTHAyHYXLdPViYJt9o%2Fch6bpn%2BLgBe99TON0GZa1AKMTFn5xUNoixL--WbCLVYx2pxNojkp0geiJm4OjceuKL8YcWF3cASNx%2B602y54--QYpBDS6yKL9nI2PNYV%2B3pF1FZe6ywX5v5fl%2BiPZ0HLn%2F%2BMZzF40gGdYP6lYbqhPRxSKPoJ9uunXsJ2PK1mq8LiEvoT6L3PrhVPub%2BTnChNgPcnHjP%2F8ef40H9XXFKHPwqllPSiVoWYNnnSqZCGZKAp86cTEP--jffosiR"
+        "url": "https://www.ebay.nl/itm/158037780642?_skw=dragon+ball+energy+marker+E-46+silver+english&hash=item24cbc928a2:g:8ugAAeSwuOVqQlkO&amdata=enc%3AAQAMAAABEDjpraP0y%2FlFjxwOn%2FEnhiK8ebVfTQGRELDtLBmuKMyjjBC%2BWeq0h1QfS1ZWpqOfJKdzxoC9x7RfQW5V3vUllFNmVnqs6y%2BTHAyHYXLdPViYJt9o%2Fch6bpn%2BLgBe99TON0GZa1AKMTFn5xUNoixL--U%2BnFmuKZugTVIhAvEFf5%2F4PIAHIFRX2OIvvsQWjwVJ%2B91bCXr2rGIVpSbp135fLNKCtU0rl30THdPNF7Ayvf10O5zl7RvEEEzU8y4t5%2FVRG%2FKDnEeYdaj%2F7QEy0eIpSx6bXX7mx7ST5v7l8yan2e7fxJGcZG8DtZOpdPwDPei8aLX7S2zfMbK5km5MycEIT3Hbv4w3MWaAoPUEcMf%2BUO6C"
       },
       {
         "title": "Dragon Ball Fusion World Booster Silver Energy Marker E-46",
@@ -143,18 +143,18 @@
         "url": "https://www.ebay.nl/itm/127846829828?_skw=dragon+ball+energy+marker+E-46+silver+english&hash=item1dc443cf04:g:5H0AAeSw93Np-U7Y"
       }
     ],
-    "last_scraped": "2026-12-18T23:57:52.236018",
+    "last_scraped": "2026-12-19T04:46:20.605526",
     "pricecharting_url": "https://www.pricecharting.com/game/dragon-ball-fusion-world-energy-markers/energy-marker-silver-e-46"
   },
   "E-46-silver-JP": {
     "name": "Energy Marker E-46 [Silver Foil] (Japanese)",
     "set": "Manga Booster 01 JP",
     "language": "JP",
-    "count": 33,
+    "count": 32,
     "min": 39.68,
     "median": 62.06,
     "max": 1211.3,
-    "avg": 218.37,
+    "avg": 214.94,
     "samples": [
       {
         "title": "Energy Marker E-46 Manga Booster 01 - Dragon Ball Fusion World Japanese",
@@ -175,7 +175,7 @@
         "price": 42.49,
         "currency": "GBP",
         "marketplace": "EBAY_GB",
-        "url": "https://www.ebay.co.uk/itm/920185264365?_skw=dragon+ball+energy+marker+E-46+japanese&hash=itemd63f50d8ed:g:swIAAeSw8d9rBGl3&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiKl%2F6tYP80R83ICzWCtnZsbb%2Btreedh8Q%2BS4K89FlxlnvV4Rpy8DCUWwHU4X8AGCKsMnU%2BAz2zAD9IISZycfgtfn5b5sGJZtgs34BG8zKjDXErBduEhsN0g413VwZBxXxJd4I0btTTvup8sc90K9FQomBZ7%2Ft%2BkSrJcSD%2FRBqGlO0ppiZeCDDkOSGxicsIB45jXZV1iJUvXiecZDGUnnz2qapP78nuQbIFh4BeymnVJJXCrkjdnyjMu46yRUayEL7m3e5ktN3SCcDoC0l5Y%2BRyhDq3QvkMZ1gxmsrGe7C9IqYMk6goWBydon5NUH6YdKnE%3D"
+        "url": "https://www.ebay.co.uk/itm/920185264365?_skw=dragon+ball+energy+marker+E-46+japanese&hash=itemd63f50d8ed:g:swIAAeSw8d9rBGl3&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiKl%2F6tYP80R83ICzWCtnZsbb%2Btreedh8Q%2BS4K89FlxlnvV4Rpy8DCUWwHU4X8AGCKsMnU%2BAz2zAD9IISZycfgtfn5b5sGJZtgs34BG8zKjDXErBduEhsN0g413VwZBxXxLBny%2FODsQO0gANAA3tamRDigQfQh3DOS7ECNoFg7lIyd%2ByC8xn2tpiaQ0ZtVLWveryaq3WnPhuXkHjMxdc50Ttd40sw6jL5DN5bUbpxs55%2BJQnQlJu3XlT0HZ%2BZcCiyRtc2yfyTR6Pyzeip0K7Q1CtkL2068Mk65Si%2F7vKuIv%2B4wZpgXg5F30%2F7tnEoME0jCA%3D"
       },
       {
         "title": "Energy Marker E-46 Manga Booster 01 - Dragon Ball Fusion World Japanese NM",
@@ -192,7 +192,7 @@
         "url": "https://www.ebay.co.uk/itm/920170029673?_skw=dragon+ball+energy+marker+E-46+japanese&hash=itemd63e686269:g:zuwAAeSwzfVrAiDx"
       }
     ],
-    "last_scraped": "2026-12-18T23:57:58.931429",
+    "last_scraped": "2026-12-19T04:46:26.614043",
     "pricecharting_url": "https://www.pricecharting.com/game/dragon-ball-japanese-fusion-world-energy-markers/energy-marker-silver-e-46"
   },
   "E-50-silver-EN": {
@@ -210,7 +210,7 @@
         "price": 45.12,
         "currency": "EUR",
         "marketplace": "EBAY_NL",
-        "url": "https://www.ebay.nl/itm/198858432501?_skw=dragon+ball+energy+marker+E-50+silver+english&hash=item2e4ce2dff5:g:ta4AAeSwc5JrGj5b&amdata=enc%3AAQAMAAABEDjpraP0y%2FlFjxwOn%2FEnhiLUpIBJgWVBtYmvt9jc2CjARjQ8Xtp0%2FYQJ2vw77OVrTpm3T%2FovVmIWxYjy%2Fgw%2F2dhTZszvuXmXlLkXfpIxgS5pT6gQhwsXIss%2FRiTvcyog2dATjU1yMe0r4obEJNhYg0mDKJRZtuiI6fTwxxD6TwFINN4A0anNDIDoVMGJnHlZEXYcG3iHdFGbNzS4J2fNpf5jU6G9WW1j9pT5U7lmNgzNZa0%2By7kzU%2FvPDiMn59jj%2B7Xnr7sPL%2BAQgE1N3PLwOlROtIvYaWOOVuyJvxjk68VW0vEEPbG%2BswxIa3s2cmxFad%2FGP9%2Brv4vdhLEvXDWX4ewyjMprk5Tu8NMaMq6Gd5%2BM"
+        "url": "https://www.ebay.nl/itm/198858432501?_skw=dragon+ball+energy+marker+E-50+silver+english&hash=item2e4ce2dff5:g:ta4AAeSwc5JrGj5b&amdata=enc%3AAQAMAAABEDjpraP0y%2FlFjxwOn%2FEnhiLUpIBJgWVBtYmvt9jc2CjARjQ8Xtp0%2FYQJ2vw77OVrTpm3T%2FovVmIWxYjy%2Fgw%2F2dhTZszvuXmXlLkXfpIxgS5pT6gQhwsXIss%2FRiTvcyog2dATjU1yMe0r4obEJNhYg0lsnyIoaX2J%2FHQartMagOjOxXQqmd5SFzbAbP4II7Lh6ZrZ3Q%2Bn7z8lgVF%2BMwAwHCl6BdT2PVZhqvLqV%2BLCyqo9hijW%2BSyH1rJ6NS6ydHB7aIxIyghKmjgLK1yliBqnquVTt03rz4jKrznoKkMzMfgQgbnsq1Ck43ztqbpGUH5UQHprViLws%2FdQHojyo%2FeX71srICoKaeGvq%2FlxYM8F5SVu"
       },
       {
         "title": "Dragon Ball Fusion World Manga Booster 01 E-50 Silver Energy Marker",
@@ -241,18 +241,18 @@
         "url": "https://www.ebay.nl/itm/327246357863?_skw=dragon+ball+energy+marker+E-50+silver+english&hash=item4c31672567:g:FXMAAeSwKA1qSQC6"
       }
     ],
-    "last_scraped": "2026-12-18T23:58:02.293735",
+    "last_scraped": "2026-12-19T04:46:29.302298",
     "pricecharting_url": "https://www.pricecharting.com/game/dragon-ball-fusion-world-energy-markers/energy-marker-silver-e-50"
   },
   "E-50-silver-JP": {
     "name": "Energy Marker E-50 [Silver Foil] (Japanese)",
     "set": "Manga Booster 01 JP",
     "language": "JP",
-    "count": 35,
+    "count": 34,
     "min": 35.27,
-    "median": 104.7,
+    "median": 110.45,
     "max": 1024.8,
-    "avg": 210.1,
+    "avg": 219.23,
     "samples": [
       {
         "title": "Energy Marker E-50 Manga Booster 01 - Dragon Ball Fusion World Japanese",
@@ -262,13 +262,6 @@
         "url": "https://www.ebay.co.uk/itm/820256136856?_skw=dragon+ball+energy+marker+E-50+japanese&hash=itembefb135e98:g:x70AAeSw16hoX3vI"
       },
       {
-        "title": "Energy Marker (Vol.15 Cover) E-50 Dragon Ball Card Japanese Near Mint",
-        "price": 37.02,
-        "currency": "GBP",
-        "marketplace": "EBAY_GB",
-        "url": "https://www.ebay.co.uk/itm/920248194954?_skw=dragon+ball+energy+marker+E-50+japanese&hash=itemd64311178a:g:2UkAAeSwAz9rHYav"
-      },
-      {
         "title": "Energy Marker E-50 Manga Booster 01 - Dragon Ball Fusion World Japanese NM",
         "price": 40.25,
         "currency": "GBP",
@@ -276,21 +269,28 @@
         "url": "https://www.ebay.co.uk/itm/198441483366?_skw=dragon+ball+energy+marker+E-50+japanese&hash=item2e3408bc66:g:~nMAAeSw~4xqNoEa"
       },
       {
-        "title": "Energy Marker (Vol.15 Cover) E-50 Dragon Ball Card Japanese Near Mint",
-        "price": 42.74,
-        "currency": "EUR",
-        "marketplace": "EBAY_NL",
-        "url": "https://www.ebay.nl/itm/147726295866?_skw=dragon+ball+energy+marker+E-50+japanese&hash=item22652c633a:g:UUgAAeSw3V1rHXub"
-      },
-      {
         "title": "Energy Marker Vol 15 E-50  Manga Booster Dragon Ball Fusion World Japan",
         "price": 43.54,
         "currency": "EUR",
         "marketplace": "EBAY_NL",
         "url": "https://www.ebay.nl/itm/336042966084?_skw=dragon+ball+energy+marker+E-50+japanese&hash=item4e3db8bc44:g:0rMAAeSwYqtoY4Vl"
+      },
+      {
+        "title": "Energy Marker E-50 Manga Booster 01 Dragon Ball Fusion World Japanese NM",
+        "price": 45.5,
+        "currency": "GBP",
+        "marketplace": "EBAY_GB",
+        "url": "https://www.ebay.co.uk/itm/198743977900?_skw=dragon+ball+energy+marker+E-50+japanese&hash=item2e46106fac:g:QaoAAeSwK4BqTSJR"
+      },
+      {
+        "title": "Dragon Ball Fusion World Manga booster 01 Energy Marker E-50 Silver NM",
+        "price": 50.77,
+        "currency": "EUR",
+        "marketplace": "EBAY_NL",
+        "url": "https://www.ebay.nl/itm/137607015308?_skw=dragon+ball+energy+marker+E-50+japanese&hash=item200a046b8c:g:LO4AAeSwUcpqel7L"
       }
     ],
-    "last_scraped": "2026-12-18T23:58:08.706986",
+    "last_scraped": "2026-12-19T04:46:36.006020",
     "pricecharting_url": "https://www.pricecharting.com/game/dragon-ball-japanese-fusion-world-energy-markers/energy-marker-silver-e-50"
   },
   "SB01-030-altart-EN": {
@@ -322,7 +322,7 @@
         "price": 56.42,
         "currency": "EUR",
         "marketplace": "EBAY_NL",
-        "url": "https://www.ebay.nl/itm/377618560053?_skw=dragon+ball+dabura+SB01-030+alt+art+english&hash=item57ebd1f435:g:AYwAAeSwV6Fq6h~z&amdata=enc%3AAQAMAAABEDjpraP0y%2FlFjxwOn%2FEnhiI1ngZybfbuqAnVf2Wn5KvWWcCRQlbUeUC95QT9tblgkOKHmSfiI0rvXq4Eo7xpRr4MqlrgSh7pfqVs3sguFWlX7E5j9z3jdqDmKAjjBE2vajKM3scQz95%2Bn4jcnJJuxRN12HsoJlU%2FdUEHt9%2F6uFDQ7ZV%2Bg0kipvcaqcNL7prR5gx6KMXsWcGkms2dHYIObAyjMfSgUUo2hpoql%2Ful0zfq%2FcJz333TJDZJbO5ZgTvkstlfTPeN%2Bb4Ql3165TeV9EHT94ih%2B5F1UPQZ0f%2FasBc4Va8pMJX4ZsTyELaih6jF0qIhKWomd%2Bghq9m6OoGpxj%2BsAiMJO4m5g%2B0qAu4nlt4L"
+        "url": "https://www.ebay.nl/itm/377618560053?_skw=dragon+ball+dabura+SB01-030+alt+art+english&hash=item57ebd1f435:g:AYwAAeSwV6Fq6h~z&amdata=enc%3AAQAMAAABEDjpraP0y%2FlFjxwOn%2FEnhiI1ngZybfbuqAnVf2Wn5KvWWcCRQlbUeUC95QT9tblgkOKHmSfiI0rvXq4Eo7xpRr4MqlrgSh7pfqVs3sguFWlX7E5j9z3jdqDmKAjjBE2vajKM3scQz95%2Bn4jcnJJuxRMHt%2FlUnp8xNL9f0DEj7TtJfI4gBg7kmMjgXSChY5hLSScrJ0xk1tdKyQ2K1P0xQEtm9eg%2FmzyAhHfGU3hxiSbjrgYO5f2rFWXV8Lk6kaMFH8L5vzY8GyORnPC6W2BR3june8gkKmBjQj3e2Gf%2F6LiavOo40casIWOrtdpl09eGl6NfOXEnlFaU97rSchXiyEfY%2FwVfM3cPv0RgxeeHr%2ByF"
       },
       {
         "title": "Bandai Dragon Ball Super Card Game Dabura SB01-030 Rare Foil",
@@ -339,18 +339,18 @@
         "url": "https://www.ebay.nl/itm/800267724043?_skw=dragon+ball+dabura+SB01-030+alt+art+english&hash=itemba53ac650b:g:Ez8AAeSwTnJqQ~Bb"
       }
     ],
-    "last_scraped": "2026-12-18T23:58:11.705907",
+    "last_scraped": "2026-12-19T04:46:38.767768",
     "pricecharting_url": "https://www.pricecharting.com/game/dragon-ball-fusion-world-manga-booster-01/dabura-alternate-art-sb01-030"
   },
   "SB01-030-altart-JP": {
     "name": "Dabura [Alternate Art] SB01-030 (Japanese)",
     "set": "Manga Booster 01 JP",
     "language": "JP",
-    "count": 38,
+    "count": 37,
     "min": 5.32,
     "median": 48.38,
     "max": 169.25,
-    "avg": 54.3,
+    "avg": 54.55,
     "samples": [
       {
         "title": "Dabura SB01-030 Dragon Ball Super Fusion World Japanese Rare NM",
@@ -385,10 +385,10 @@
         "price": 22.24,
         "currency": "GBP",
         "marketplace": "EBAY_GB",
-        "url": "https://www.ebay.co.uk/itm/198441492433?_skw=dragon+ball+dabura+SB01-030+japanese&hash=item2e3408dfd1:g:aFkAAeSwTLhqNoKT&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiKcFeG%2F6%2FmJzX%2FYWON5ATGnFMxfNUGTfcQdIzH6kBBAGEL%2F2bbbtns6%2F2O89ZT2Te4%2BsMAXPJvxuavVYc7dhEw%2FuMCcvlArs0iWmYv3cVy4gQNXTmCPKACs3V7VPkcgXTc5vfD0cinX%2FkYAP4akAg9zvRZv3svsxXG4FhDPYOQuuPY4EnA33uZHsCDnlYQJRjHfWQcsXyAkOipM25Ik6NDrkEkJuRxdUkTUD3AyTcquErs10tMMcWbpE%2FXD6rOXsB5LVTdlfHG9IViULNSBB8BcbJD0Bz8%2B5cvFWPuBF%2FJ0P%2BdX3cXr%2FPt8fLIcVfweS18%3D"
+        "url": "https://www.ebay.co.uk/itm/198441492433?_skw=dragon+ball+dabura+SB01-030+japanese&hash=item2e3408dfd1:g:aFkAAeSwTLhqNoKT&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiKcFeG%2F6%2FmJzX%2FYWON5ATGnFMxfNUGTfcQdIzH6kBBAGEL%2F2bbbtns6%2F2O89ZT2Te4%2BsMAXPJvxuavVYc7dhEw%2FuMCcvlArs0iWmYv3cVy4gQNXTmCPKACs3V7VPkcgXTd5RgmAIWkWPjobB%2BJt28Nfe0Ab8zLrMf57sNmrI7EO50oQn1zgQmV0VxoKB%2B6LWUHU115honLlz99ihKsqLHPeSYwmjgkUFOjl3CSaNZTA1LxvOhy%2FDaT%2F1dfPigkBrbU1SlZ7ZLar7qQrR3zfLHF%2FiDtqh7en2sLDrpwT5b87m%2BB09jJ7nvgNdvsQTqFwrUQ%3D"
       }
     ],
-    "last_scraped": "2026-12-18T23:58:18.360009",
+    "last_scraped": "2026-12-19T04:46:44.898536",
     "pricecharting_url": "https://www.pricecharting.com/game/dragon-ball-japanese-fusion-world-manga-booster-01/dabura-alternate-art-sb01-030"
   }
 }
