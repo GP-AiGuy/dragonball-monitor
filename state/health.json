@@ -2,8 +2,8 @@
   "shops": {
     "Bol.com|https://www.bol.com/nl/nl/s/?searchtext=dragon+ball+booster+box": {
       "consecutive_failures": 0,
-      "consecutive_zero_results": 1420,
-      "last_success": "2026-12-29T18:12:31.200401",
+      "consecutive_zero_results": 1421,
+      "last_success": "2026-12-29T23:39:28.653595",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
@@ -42,25 +42,25 @@
     },
     "TBH Store|https://www.tbhstore.nl/c-7253195/dragon-ball-tcg/": {
       "consecutive_failures": 0,
-      "consecutive_zero_results": 1416,
-      "last_success": "2026-12-29T18:12:54.701499",
+      "consecutive_zero_results": 1417,
+      "last_success": "2026-12-29T23:39:52.412173",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
     },
     "Pokeca|https://pokeca.nl/collections/dragon-ball-super": {
       "consecutive_failures": 0,
-      "consecutive_zero_results": 0,
-      "last_success": "2026-12-29T18:13:19.947322",
+      "consecutive_zero_results": 1,
+      "last_success": "2026-12-29T23:39:54.531632",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
     },
     "Spellenvariant|https://www.spellenvariant.nl/trading-card-games/dragon-ball-tcg": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 0,
       "consecutive_zero_results": 0,
-      "last_success": "2026-12-29T09:40:36.193583",
-      "last_error": "Page.goto: Timeout 20000ms exceeded.\nCall log:\nnavigating to \"https://www.spellenvariant.nl/trading-card-games/dragon-ball-tcg\", waiting until \"domcontentloaded\"\n",
+      "last_success": "2026-12-29T23:40:19.224411",
+      "last_error": null,
       "disabled": false,
       "alerted_disabled": false
     },
@@ -82,8 +82,8 @@
     },
     "TF-Robots|https://www.tf-robots.nl/?s=dragon+ball+booster": {
       "consecutive_failures": 0,
-      "consecutive_zero_results": 1418,
-      "last_success": "2026-12-29T18:12:56.830008",
+      "consecutive_zero_results": 1419,
+      "last_success": "2026-12-29T23:39:55.518878",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
@@ -98,32 +98,32 @@
     },
     "TCGHaven|https://tcghaven.nl/collections/dragon-ball-super": {
       "consecutive_failures": 0,
-      "consecutive_zero_results": 1420,
-      "last_success": "2026-12-29T18:12:58.712202",
+      "consecutive_zero_results": 1421,
+      "last_success": "2026-12-29T23:39:56.061473",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
     },
     "AlpsTCG|https://alpstcg.nl/collections/dragon-ball-super-card-game": {
       "consecutive_failures": 0,
-      "consecutive_zero_results": 1370,
-      "last_success": "2026-12-29T18:13:17.681864",
+      "consecutive_zero_results": 1371,
+      "last_success": "2026-12-29T23:40:16.174727",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
     },
     "TcgReus|https://www.tcgreus.nl/en/categories/dragon-ball-super-card-game": {
       "consecutive_failures": 0,
-      "consecutive_zero_results": 1420,
-      "last_success": "2026-12-29T18:13:19.008262",
+      "consecutive_zero_results": 1421,
+      "last_success": "2026-12-29T23:40:19.888512",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
     },
     "Arly Trading|https://arlytrading.nl/productcategorie/dragon-ball-super-card-game/": {
       "consecutive_failures": 0,
-      "consecutive_zero_results": 1413,
-      "last_success": "2026-12-29T18:13:20.625946",
+      "consecutive_zero_results": 1414,
+      "last_success": "2026-12-29T23:40:19.658035",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
@@ -146,8 +146,8 @@
     },
     "Cardmarket|https://www.cardmarket.com/en/DragonBallSuperFusionWorld/Products/Booster-Boxes": {
       "consecutive_failures": 0,
-      "consecutive_zero_results": 1420,
-      "last_success": "2026-12-29T18:15:40.210131",
+      "consecutive_zero_results": 1421,
+      "last_success": "2026-12-29T23:42:37.284790",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
@@ -162,32 +162,32 @@
     },
     "Magic Madhouse|https://www.magicmadhouse.co.uk/search?w=dragon+ball+booster+box": {
       "consecutive_failures": 0,
-      "consecutive_zero_results": 1419,
-      "last_success": "2026-12-29T18:15:42.038202",
+      "consecutive_zero_results": 1420,
+      "last_success": "2026-12-29T23:42:44.539911",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
     },
     "Chaos Cards|https://www.chaoscards.co.uk/cards/dragon-ball-super/sealed-product": {
       "consecutive_failures": 0,
-      "consecutive_zero_results": 1420,
-      "last_success": "2026-12-29T18:15:44.515111",
+      "consecutive_zero_results": 1421,
+      "last_success": "2026-12-29T23:42:46.913739",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
     },
     "Total Cards|https://www.totalcards.net/dragon-ball-super-card-game?p=1&search=booster+box": {
       "consecutive_failures": 0,
-      "consecutive_zero_results": 1420,
-      "last_success": "2026-12-29T18:15:57.701036",
+      "consecutive_zero_results": 1421,
+      "last_success": "2026-12-29T23:42:52.457151",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
     },
     "Fantasywelt|https://www.fantasywelt.de/Suche?q=dragon+ball+booster+display": {
       "consecutive_failures": 0,
-      "consecutive_zero_results": 1420,
-      "last_success": "2026-12-29T18:16:00.446954",
+      "consecutive_zero_results": 1421,
+      "last_success": "2026-12-29T23:42:56.217797",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
@@ -210,32 +210,32 @@
     },
     "Amazon.co.uk|https://www.amazon.co.uk/s?k=dragon+ball+super+card+game+booster+box": {
       "consecutive_failures": 0,
-      "consecutive_zero_results": 1420,
-      "last_success": "2026-12-29T18:16:02.202835",
+      "consecutive_zero_results": 1421,
+      "last_success": "2026-12-29T23:43:00.695152",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
     },
     "Nin-Nin-Game|https://www.nin-nin-game.com/en/dragon-ball-tcg/": {
       "consecutive_failures": 0,
-      "consecutive_zero_results": 1374,
-      "last_success": "2026-12-29T18:13:22.725541",
+      "consecutive_zero_results": 1375,
+      "last_success": "2026-12-29T23:40:20.624421",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
     },
     "4X Trading|https://4xtrading.eu/categoria-prodotto/dragon-ball-super-card-game/": {
       "consecutive_failures": 0,
-      "consecutive_zero_results": 1370,
-      "last_success": "2026-12-29T18:13:42.309637",
+      "consecutive_zero_results": 1371,
+      "last_success": "2026-12-29T23:40:41.481292",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
     },
     "Hobby Genki|https://hobby-genki.com/en/dragon-ball-series/": {
       "consecutive_failures": 0,
-      "consecutive_zero_results": 1374,
-      "last_success": "2026-12-29T18:13:42.629350",
+      "consecutive_zero_results": 1375,
+      "last_success": "2026-12-29T23:40:43.076885",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
@@ -249,25 +249,25 @@
       "alerted_disabled": false
     },
     "OnyTCG (Fusion World preorders)|https://onytcg.com/en/categoria/Preordini-dragon-ball-super-fusion-world": {
-      "consecutive_failures": 1,
-      "consecutive_zero_results": 316,
-      "last_success": "2026-12-29T09:41:24.630184",
-      "last_error": "Page.goto: Timeout 20000ms exceeded.\nCall log:\nnavigating to \"https://onytcg.com/en/categoria/Preordini-dragon-ball-super-fusion-world\", waiting until \"domcontentloaded\"\n",
+      "consecutive_failures": 0,
+      "consecutive_zero_results": 317,
+      "last_success": "2026-12-29T23:41:07.264040",
+      "last_error": null,
       "disabled": false,
       "alerted_disabled": false
     },
     "Il Nuovo Mondo|https://www.ilnuovomondoshop.it/en/trading-cards/dragon-ball-fusion-": {
       "consecutive_failures": 0,
       "consecutive_zero_results": 0,
-      "last_success": "2026-12-29T18:14:24.598811",
+      "last_success": "2026-12-29T23:41:32.575194",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
     },
     "GameTrade|https://www.gametrade.it/Search/dragon-ball-super-fusion-world": {
       "consecutive_failures": 0,
-      "consecutive_zero_results": 4,
-      "last_success": "2026-12-29T18:13:55.227532",
+      "consecutive_zero_results": 5,
+      "last_success": "2026-12-29T23:40:55.458829",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
@@ -282,24 +282,24 @@
     },
     "Jap-One|https://jap-one.com/en/65-dragon-ball-super": {
       "consecutive_failures": 0,
-      "consecutive_zero_results": 1351,
-      "last_success": "2026-12-29T18:14:17.697245",
+      "consecutive_zero_results": 1352,
+      "last_success": "2026-12-29T23:41:13.445267",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
     },
     "Aquitaz|https://aquitaz.se/en/collections/dragon-ball-super": {
       "consecutive_failures": 0,
-      "consecutive_zero_results": 1372,
-      "last_success": "2026-12-29T18:14:19.847412",
+      "consecutive_zero_results": 1373,
+      "last_success": "2026-12-29T23:41:14.067882",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
     },
     "The Card Vault|https://thecardvault.co.uk/collections/dragon-ball-super-cg-booster-boxes": {
       "consecutive_failures": 0,
-      "consecutive_zero_results": 1270,
-      "last_success": "2026-12-29T18:14:27.325785",
+      "consecutive_zero_results": 1271,
+      "last_success": "2026-12-29T23:41:19.229653",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
@@ -314,72 +314,72 @@
     },
     "Hobbix Change|https://www.hobbixchange.co.nz/collections/dragon-ball-super-card-game": {
       "consecutive_failures": 0,
-      "consecutive_zero_results": 1337,
-      "last_success": "2026-12-29T18:14:31.298370",
+      "consecutive_zero_results": 1338,
+      "last_success": "2026-12-29T23:41:31.251802",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
     },
     "Games Island|https://games-island.eu/en/c/Card-Games/Dragon-Ball-Booster-Display": {
       "consecutive_failures": 0,
-      "consecutive_zero_results": 1226,
-      "last_success": "2026-12-29T18:14:29.313372",
+      "consecutive_zero_results": 1227,
+      "last_success": "2026-12-29T23:41:25.900173",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
     },
     "Loot Cave|https://lootcave.de/category/dragon-ball-super/": {
       "consecutive_failures": 0,
-      "consecutive_zero_results": 1350,
-      "last_success": "2026-12-29T18:14:43.933951",
+      "consecutive_zero_results": 1351,
+      "last_success": "2026-12-29T23:41:37.971107",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
     },
     "PT Merch|https://ptmerch.com/pt/dragon-ball-preorder/": {
       "consecutive_failures": 0,
-      "consecutive_zero_results": 1371,
-      "last_success": "2026-12-29T18:14:48.134735",
+      "consecutive_zero_results": 1372,
+      "last_success": "2026-12-29T23:41:43.266827",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
     },
     "Gathering Games|https://gatheringgames.co.uk/collections/dragon-ball-super-cg": {
       "consecutive_failures": 0,
-      "consecutive_zero_results": 1372,
-      "last_success": "2026-12-29T18:14:52.073302",
+      "consecutive_zero_results": 1373,
+      "last_success": "2026-12-29T23:41:49.813695",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
     },
     "Firestorm Games|https://www.firestormgames.co.uk/category/trading-card-games/dragon-ball-super": {
       "consecutive_failures": 0,
-      "consecutive_zero_results": 1372,
-      "last_success": "2026-12-29T18:14:53.160037",
+      "consecutive_zero_results": 1373,
+      "last_success": "2026-12-29T23:41:54.978751",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
     },
     "Flevance|https://flevance.fr/collections/dragon-ball": {
       "consecutive_failures": 0,
-      "consecutive_zero_results": 1372,
-      "last_success": "2026-12-29T18:14:55.552765",
+      "consecutive_zero_results": 1373,
+      "last_success": "2026-12-29T23:41:56.661382",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
     },
     "TCG Store IT|https://tcg-store.it/home/giochi-di-carte/dragon-ball/booster-box-dragon-ball/": {
       "consecutive_failures": 0,
-      "consecutive_zero_results": 1334,
-      "last_success": "2026-12-29T18:15:07.588227",
+      "consecutive_zero_results": 1335,
+      "last_success": "2026-12-29T23:42:01.919180",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
     },
     "Card Treasure|https://cardtreasure.ch/collections/dragon-ball-super-fusion-world": {
       "consecutive_failures": 0,
-      "consecutive_zero_results": 1368,
-      "last_success": "2026-12-29T18:15:12.047714",
+      "consecutive_zero_results": 1369,
+      "last_success": "2026-12-29T23:42:06.987879",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
@@ -394,24 +394,24 @@
     },
     "Frida M Store|https://fridamstore.com/collections/dragon-ball-fusion-world": {
       "consecutive_failures": 0,
-      "consecutive_zero_results": 1270,
-      "last_success": "2026-12-29T18:15:16.676392",
+      "consecutive_zero_results": 1271,
+      "last_success": "2026-12-29T23:42:13.546979",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
     },
     "CarteMagic|https://www.cartemagic.com/categoria-prodotto/dragon-ball/": {
       "consecutive_failures": 0,
-      "consecutive_zero_results": 1372,
-      "last_success": "2026-12-29T18:15:18.472498",
+      "consecutive_zero_results": 1373,
+      "last_success": "2026-12-29T23:42:20.695624",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
     },
     "Anime World GR|https://animeworld.gr/product-category/trading-card-games/dragon-ball-super-card-game/": {
       "consecutive_failures": 0,
-      "consecutive_zero_results": 1365,
-      "last_success": "2026-12-29T18:15:20.869333",
+      "consecutive_zero_results": 1366,
+      "last_success": "2026-12-29T23:42:22.908639",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
@@ -426,16 +426,16 @@
     },
     "Cardoreum|https://cardoreum.eu/collections/dragon-ball-super": {
       "consecutive_failures": 0,
-      "consecutive_zero_results": 1370,
-      "last_success": "2026-12-29T18:15:32.013933",
+      "consecutive_zero_results": 1371,
+      "last_success": "2026-12-29T23:42:25.926733",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
     },
     "Fantasy Sphere|https://en.fantasysphere.net/dragon-ball-super-cg": {
       "consecutive_failures": 0,
-      "consecutive_zero_results": 1371,
-      "last_success": "2026-12-29T18:15:36.879936",
+      "consecutive_zero_results": 1372,
+      "last_success": "2026-12-29T23:42:32.427633",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
@@ -450,56 +450,56 @@
     },
     "Candy Cards|https://candycards.eu/product-category/dragon-ball-super-card-game/": {
       "consecutive_failures": 0,
-      "consecutive_zero_results": 1337,
-      "last_success": "2026-12-29T18:13:44.657813",
+      "consecutive_zero_results": 1338,
+      "last_success": "2026-12-29T23:40:44.481089",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
     },
     "Montalfan|https://montalfan.com/en/product-category/dragon-ball-super-card-game/": {
       "consecutive_failures": 0,
-      "consecutive_zero_results": 1330,
-      "last_success": "2026-12-29T18:13:50.464633",
+      "consecutive_zero_results": 1331,
+      "last_success": "2026-12-29T23:40:49.935805",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
     },
     "NextCards|https://nextcards.de/collections/dragonball-fusion-world": {
       "consecutive_failures": 0,
-      "consecutive_zero_results": 0,
-      "last_success": "2026-12-29T18:14:07.043920",
+      "consecutive_zero_results": 1,
+      "last_success": "2026-12-29T23:40:43.770766",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
     },
     "Dracoon (Special Booster search)|https://dracoon.nl/?s=special+booster": {
       "consecutive_failures": 0,
-      "consecutive_zero_results": 1269,
-      "last_success": "2026-12-29T18:12:32.740549",
+      "consecutive_zero_results": 1270,
+      "last_success": "2026-12-29T23:39:30.670193",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
     },
     "88 Cardhouse (Special Booster search)|https://www.88cardhouse.com/search?q=special+booster": {
       "consecutive_failures": 0,
-      "consecutive_zero_results": 1269,
-      "last_success": "2026-12-29T18:12:32.971889",
+      "consecutive_zero_results": 1270,
+      "last_success": "2026-12-29T23:39:31.432668",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
     },
     "Gamerz Paradize (Special Booster search)|https://gamerzparadize.nl/search?q=special+booster": {
       "consecutive_failures": 0,
-      "consecutive_zero_results": 1269,
-      "last_success": "2026-12-29T18:12:33.680262",
+      "consecutive_zero_results": 1270,
+      "last_success": "2026-12-29T23:39:31.771464",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
     },
     "Zatu (Special Booster search)|https://zatu.com/search?type=product&q=special+booster+dragon+ball": {
       "consecutive_failures": 0,
-      "consecutive_zero_results": 23,
-      "last_success": "2026-12-29T18:12:32.775135",
+      "consecutive_zero_results": 24,
+      "last_success": "2026-12-29T23:39:30.330856",
       "last_error": null,
       "disabled": false,
       "alerted_disabled": false
@@ -767,7 +767,7 @@
     "Fantasy Sphere|SPECIAL2026V1|https://www.fantasysphere.net/product/boite-de-20-boosters-sp01-special-booster-volume-1-dragon-ball-super-cg-fusion-world-en-10041411": {
       "consecutive_unknown": 0,
       "consecutive_failures": 0,
-      "last_buyable": "2026-12-29T17:46:21.168418",
+      "last_buyable": "2026-12-29T23:12:19.483686",
       "last_error": null
     },
     "TCG Traders|SPECIAL2026V1|https://www.tcgtraders.eu/catalogo/booster-box/booster-box-altre-marche/prevendita-7-8-26dragon-ball-super-card-game-fusion-world-box-special-booster-2026-vol-1-eng/": {
@@ -779,53 +779,53 @@
     "Pika Pika|SPECIAL2026V1|https://www.pikapika.it/prodotto/dragon-ball-fusion-special-booster-vol-1-box-eng/": {
       "consecutive_unknown": 0,
       "consecutive_failures": 0,
-      "last_buyable": "2026-12-29T17:47:09.119371",
+      "last_buyable": "2026-12-29T23:13:11.190903",
       "last_error": null
     },
     "Card Collector|SPECIAL2026V1|https://card-collector.net/products/dragon-ball-super-card-game-fusion-world-special-booster-display-01-20-packs-englisch-ab-07-08-2026": {
       "consecutive_unknown": 0,
       "consecutive_failures": 0,
-      "last_buyable": "2026-12-29T17:47:33.118795",
+      "last_buyable": "2026-12-29T23:13:36.393316",
       "last_error": null
     },
     "Arcanum Fumetteria|SPECIAL2026V1|https://www.arcanumfumetteria.it/en/product/preordine-dragon-ball-super-card-games-fusion-world-special-booster-2026-vol-1-play-booster-display-24-eng/": {
       "consecutive_unknown": 0,
-      "consecutive_failures": 916,
+      "consecutive_failures": 917,
       "last_buyable": "2026-07-12T09:53:55.798909",
       "last_error": "deep check failed"
     },
     "Unilibro|SPECIAL2026V1|https://giochi.unilibro.it/gioco/bandai/bandai-dragon-ball-super-card-game-fusion-world-box-20-buste-special-booster-2026-vol-1-eng-possibile-allocazione-/0810199500843": {
       "consecutive_unknown": 2,
-      "consecutive_failures": 1565,
+      "consecutive_failures": 1566,
       "last_buyable": null,
       "last_error": "deep check failed"
     },
     "Manga Kaze|SPECIAL2026V1|https://www.mangakaze.com/prodotto/dragon-ball-super-card-game-fusion-world-booster-box-special-booster-2026-vol-1-eng/": {
       "consecutive_unknown": 0,
-      "consecutive_failures": 1567,
+      "consecutive_failures": 1568,
       "last_buyable": null,
       "last_error": "deep check failed"
     },
     "Tony Toys|SPECIAL2026V1|https://tonytoys.it/prodotto/dragon-ball-super-card-game-fusion-world-box-special-booster-2026-vol-1-eng/": {
       "consecutive_unknown": 0,
       "consecutive_failures": 0,
-      "last_buyable": "2026-12-29T17:49:01.956346",
+      "last_buyable": "2026-12-29T23:15:06.631669",
       "last_error": null
     },
     "PenguinTCG (ST01)|SPECIAL2026V1|https://www.penguintcg.co.uk/more-tcgs/p/dragon-ball-super-card-game-fusion-world-story-booster-01-st01-booster-box": {
       "consecutive_unknown": 0,
       "consecutive_failures": 0,
-      "last_buyable": "2026-12-29T17:49:13.951899",
+      "last_buyable": "2026-12-29T23:15:19.038586",
       "last_error": null
     },
     "Hobby Genki (ST01)|SPECIAL2026V1|https://hobby-genki.com/en/dragon-ball-series/85786-dragon-ball-super-card-game-fusion-world-story-booster-st01-20pack-box-4582770011982.html": {
       "consecutive_unknown": 0,
-      "consecutive_failures": 1567,
+      "consecutive_failures": 1568,
       "last_buyable": null,
       "last_error": "deep check failed"
     },
     "Dracoon|SPECIAL2026V1|https://dracoon.nl/product/dragon-ball-fusion-world-special-booster-box/": {
-      "consecutive_unknown": 179,
+      "consecutive_unknown": 180,
       "consecutive_failures": 1386,
       "last_buyable": null,
       "last_error": "deep check failed"
@@ -844,14 +844,14 @@
     },
     "Loot Cave|SPECIAL2026V1|https://lootcave.de/shop/dragon-ball-super-special-booster-st-01-box-20-booster/": {
       "consecutive_unknown": 13,
-      "consecutive_failures": 827,
+      "consecutive_failures": 828,
       "last_buyable": "2026-07-20T10:58:57.127011",
       "last_error": "deep check failed"
     },
     "hobbiesville.com|SPECIAL2026V1|https://hobbiesville.com/products/dragon-ball-super-fusion-world-special-booster-vol-1-pre-order": {
       "consecutive_unknown": 0,
       "consecutive_failures": 0,
-      "last_buyable": "2026-12-23T17:10:36.107311",
+      "last_buyable": "2026-12-29T23:19:04.297879",
       "last_error": null
     },
     "blinkgiftstation.com|SPECIAL2026V1|https://blinkgiftstation.com/products/dragon-ball-super-card-game-fusion-world-special-booster-display-tba-vol-1-preorder": {
@@ -863,35 +863,35 @@
     "heroesworld.ca|SPECIAL2026V1|https://heroesworld.ca/products/special-booster-box-volume-1-fusion-world-dragonball-super-card-game": {
       "consecutive_unknown": 0,
       "consecutive_failures": 0,
-      "last_buyable": "2026-12-29T17:53:49.516432",
+      "last_buyable": "2026-12-29T23:19:53.460661",
       "last_error": null
     },
     "zatu.com|SPECIAL2026V1|https://zatu.com/en-us/products/dragon-ball-super-cg-fusion-world-special-booster-packs-2026-vol-1": {
       "consecutive_unknown": 0,
-      "consecutive_failures": 23,
+      "consecutive_failures": 24,
       "last_buyable": null,
       "last_error": "deep check failed"
     },
     "pokeninjapan.store|SPECIAL2026V1|https://www.pokeninjapan.store/a/amp/products/box-dragon-ball-tcg-fusion-world-story-booster-01-st01": {
       "consecutive_unknown": 0,
       "consecutive_failures": 0,
-      "last_buyable": "2026-12-29T17:54:34.556397",
+      "last_buyable": "2026-12-29T23:20:39.986584",
       "last_error": null
     },
     "japhunter.ch|SPECIAL2026V1|https://japhunter.ch/products/dragon-ball-fusion-world-story-booster-01-st01-booster-box-display-japanese-edition": {
       "consecutive_unknown": 0,
       "consecutive_failures": 0,
-      "last_buyable": "2026-12-29T17:54:59.290785",
+      "last_buyable": "2026-12-29T23:21:06.537845",
       "last_error": null
     },
     "collectiblemadness.com.au|SPECIAL2026V1|https://collectiblemadness.com.au/products/dragon-ball-super-card-game-fusion-world-story-st01-booster-box": {
-      "consecutive_unknown": 1,
+      "consecutive_unknown": 0,
       "consecutive_failures": 0,
-      "last_buyable": "2026-12-29T09:21:51.662120",
+      "last_buyable": "2026-12-29T23:21:34.688117",
       "last_error": null
     },
     "japan-figure.com|SPECIAL2026V1|https://japan-figure.com/products/bandai-dragon-ball-super-fusion-world-st01-card-game-booster-box": {
-      "consecutive_unknown": 8,
+      "consecutive_unknown": 9,
       "consecutive_failures": 0,
       "last_buyable": "2026-12-27T04:52:59.255821",
       "last_error": null
@@ -905,13 +905,13 @@
     "pokeninjapan.store|SPECIAL2026V1|https://www.pokeninjapan.store/products/box-dragon-ball-tcg-fusion-world-story-booster-01-st01": {
       "consecutive_unknown": 0,
       "consecutive_failures": 0,
-      "last_buyable": "2026-12-29T17:56:37.000669",
+      "last_buyable": "2026-12-29T23:22:48.777749",
       "last_error": null
     },
     "Gamerz Paradize|SPECIAL2026V1|https://gamerzparadize.nl/products/dragon-ball-super-card-game-fusion-world-special-booster-box": {
       "consecutive_unknown": 0,
       "consecutive_failures": 0,
-      "last_buyable": "2026-12-29T17:51:29.597834",
+      "last_buyable": "2026-12-29T23:17:36.443570",
       "last_error": null
     },
     "Total Cards|SPECIAL2026V1|https://totalcards.net/products/dragon-ball-super-card-game-fusion-world-st01-story-booster-01-booster-box-20-packs": {
@@ -928,9 +928,9 @@
     },
     "Turol Games|SPECIAL2026V1|https://www.turolgames.com/en/dragon-ball-tcg/130113-dragon-ball-super-card-game-fusion-world-special-booster-display-01-20-packs-english": {
       "consecutive_unknown": 0,
-      "consecutive_failures": 1,
-      "last_buyable": "2026-12-29T09:18:56.179654",
-      "last_error": "deep check failed"
+      "consecutive_failures": 0,
+      "last_buyable": "2026-12-29T23:18:38.932002",
+      "last_error": null
     },
     "totalcards.net|SPECIAL2026V1|https://totalcards.net/products/dragon-ball-super-card-game-fusion-world-st01-story-booster-01-booster-pack": {
       "consecutive_unknown": 0,
@@ -947,7 +947,7 @@
     "store.401games.ca|SPECIAL2026V1|https://store.401games.ca/products/dragon-ball-super-fusion-world-special-booster-vol-1": {
       "consecutive_unknown": 0,
       "consecutive_failures": 0,
-      "last_buyable": "2026-12-29T17:57:51.440571",
+      "last_buyable": "2026-12-29T23:24:05.459747",
       "last_error": null
     },
     "flipsidegaming.com|SPECIAL2026V1|https://flipsidegaming.com/products/dragon-ball-super-fusion-world-special-booster-01-booster-box": {
@@ -964,48 +964,48 @@
     },
     "zatu.com|SPECIAL2026V1|https://zatu.com/en-us/products/dragon-ball-super-cg-fusion-world-special-booster-box-2026-vol-1": {
       "consecutive_unknown": 0,
-      "consecutive_failures": 7,
+      "consecutive_failures": 8,
       "last_buyable": null,
       "last_error": "deep check failed"
     },
     "gamerzparadize.nl|SPECIAL2026V1|https://gamerzparadize.nl/en/products/dragon-ball-super-card-game-fusion-world-special-booster-box": {
       "consecutive_unknown": 0,
       "consecutive_failures": 0,
-      "last_buyable": "2026-12-29T17:59:23.117405",
+      "last_buyable": "2026-12-29T23:25:42.145918",
       "last_error": null
     },
     "dracoon.nl|SPECIAL2026V1|https://dracoon.nl/product/dragon-ball-fusion-world-special-booster-box/": {
       "consecutive_unknown": 0,
-      "consecutive_failures": 51,
+      "consecutive_failures": 52,
       "last_buyable": "2026-12-15T04:49:44.557489",
       "last_error": "deep check failed"
     },
     "rollntrade.com|SPECIAL2026V1|https://rollntrade.com/product/dragon-ball-super-card-game-fusion-world-special-booster-box-01-20-packs/": {
       "consecutive_unknown": 0,
-      "consecutive_failures": 1049,
+      "consecutive_failures": 1050,
       "last_buyable": null,
       "last_error": "deep check failed"
     },
     "coolstuffinc.com|SPECIAL2026V1|https://www.coolstuffinc.com/p/433117": {
       "consecutive_unknown": 0,
       "consecutive_failures": 0,
-      "last_buyable": "2026-12-29T18:00:28.101150",
+      "last_buyable": "2026-12-29T23:26:47.569732",
       "last_error": null
     },
     "nyzfighters.com|SPECIAL2026V1|https://nyzfighters.com/products/dragon-ball-super-fusion-world-st01-story-booster-01": {
       "consecutive_unknown": 0,
       "consecutive_failures": 0,
-      "last_buyable": "2026-12-29T18:00:50.775070",
+      "last_buyable": "2026-12-29T23:27:10.651579",
       "last_error": null
     },
     "onytcg.com|SPECIAL2026V1|https://onytcg.com/en/product/dragon-ball-super-card-game-fusion-world-st01-special-booster-display-01-box-20-packs-eng": {
       "consecutive_unknown": 0,
-      "consecutive_failures": 1,
-      "last_buyable": "2026-12-29T09:27:52.954389",
-      "last_error": "deep check failed"
+      "consecutive_failures": 0,
+      "last_buyable": "2026-12-29T23:27:35.413770",
+      "last_error": null
     },
     "shop.app|SPECIAL2026V1|https://shop.app/products/15479743479881/dragon-ball-super-tcg-fusion-world-story-booster-01-pre-order": {
-      "consecutive_unknown": 70,
+      "consecutive_unknown": 71,
       "consecutive_failures": 0,
       "last_buyable": "2026-12-05T02:33:58.012341",
       "last_error": null
@@ -1013,31 +1013,31 @@
     "holohorsegames.com|SPECIAL2026V1|https://www.holohorsegames.com/products/dragon-ball-super-tcg-fusion-world-special-booster-01": {
       "consecutive_unknown": 0,
       "consecutive_failures": 0,
-      "last_buyable": "2026-12-29T18:01:57.254520",
+      "last_buyable": "2026-12-29T23:28:24.407986",
       "last_error": null
     },
     "game-academia.myshopify.com|SPECIAL2026V1|https://game-academia.myshopify.com/collections/tcg-pre-order-catalog/products/dragon-ball-super-card-game-fusion-world-dbs-st01-story-booster-01-japanese-booster-box": {
       "consecutive_unknown": 0,
       "consecutive_failures": 0,
-      "last_buyable": "2026-12-29T18:02:20.109187",
+      "last_buyable": "2026-12-29T23:28:48.302884",
       "last_error": null
     },
     "miyabihobby.com|SPECIAL2026V1|https://miyabihobby.com/products/tdbf23018": {
       "consecutive_unknown": 0,
       "consecutive_failures": 0,
-      "last_buyable": "2026-12-29T18:02:43.197812",
+      "last_buyable": "2026-12-29T23:29:12.204127",
       "last_error": null
     },
     "gamersguildaz.com|SPECIAL2026V1|https://gamersguildaz.com/products/dragon-ball-super-tcg-fusion-world-story-booster-01-case-st01": {
       "consecutive_unknown": 0,
       "consecutive_failures": 0,
-      "last_buyable": "2026-12-29T18:03:08.679983",
+      "last_buyable": "2026-12-29T23:29:36.861128",
       "last_error": null
     },
     "store.401games.ca|SPECIAL2026V1|https://store.401games.ca/products/dragon-ball-super-fusion-world-story-booster-vol-1": {
       "consecutive_unknown": 0,
       "consecutive_failures": 0,
-      "last_buyable": "2026-12-29T18:03:32.324113",
+      "last_buyable": "2026-12-29T23:30:03.017981",
       "last_error": null
     },
     "gameshack.ca|SPECIAL2026V1|https://www.gameshack.ca/products/dbs-fusion-world-special-bbx-1": {
@@ -1049,13 +1049,13 @@
     "universetcg.com|SPECIAL2026V1|https://www.universetcg.com/products/dbs-fw-st01-booster-box-case-preorder": {
       "consecutive_unknown": 0,
       "consecutive_failures": 0,
-      "last_buyable": "2026-12-29T18:04:18.751342",
+      "last_buyable": "2026-12-29T23:30:51.941017",
       "last_error": null
     },
     "gamerzparadize.nl|SPECIAL2026V1|https://gamerzparadize.nl/products/dragon-ball-super-card-game-fusion-world-special-booster-box": {
       "consecutive_unknown": 0,
       "consecutive_failures": 0,
-      "last_buyable": "2026-12-29T18:04:41.333854",
+      "last_buyable": "2026-12-29T23:31:16.516180",
       "last_error": null
     },
     "88cardhouse.com|SPECIAL2026V1|https://www.88cardhouse.com/products/dragon-ball-fusion-world-english-sb-01-special-booster-01-booster-box-pre-order": {
@@ -1079,31 +1079,31 @@
     "guitoonstcg.com|SPECIAL2026V1|https://guitoonstcg.com/en/products/dragon-ball-super-card-game-fusion-world-story-booster-display-st01-20-packs-en": {
       "consecutive_unknown": 0,
       "consecutive_failures": 0,
-      "last_buyable": "2026-12-29T18:06:12.756652",
+      "last_buyable": "2026-12-29T23:32:52.038444",
       "last_error": null
     },
     "universetcg.com|SPECIAL2026V1|https://www.universetcg.com/products/dbs-fw-st01-booster-box-preorder": {
       "consecutive_unknown": 0,
       "consecutive_failures": 0,
-      "last_buyable": "2026-12-29T18:06:35.461401",
+      "last_buyable": "2026-12-29T23:33:15.507908",
       "last_error": null
     },
     "onytcg.it|SPECIAL2026V1|https://onytcg.it/en/product/dragon-ball-super-card-game-fusion-world-st01-special-booster-display-01-box-20-packs-eng": {
       "consecutive_unknown": 0,
-      "consecutive_failures": 1,
-      "last_buyable": "2026-12-29T09:33:57.092733",
-      "last_error": "deep check failed"
+      "consecutive_failures": 0,
+      "last_buyable": "2026-12-29T23:33:40.603190",
+      "last_error": null
     },
     "gamestop.com|SPECIAL2026V1|https://www.gamestop.com/toys-games/trading-cards/products/dragon-ball-super-card-game-fusion-world-story-booster-01-pack-sb01/20033935.html": {
       "consecutive_unknown": 0,
       "consecutive_failures": 0,
-      "last_buyable": "2026-12-29T18:07:04.708113",
+      "last_buyable": "2026-12-29T23:33:51.244721",
       "last_error": null
     },
     "stompinggroundstcg.com|SPECIAL2026V1|https://www.stompinggroundstcg.com/products/dragon-ball-super-fusion-world-story-booster-st01": {
       "consecutive_unknown": 0,
       "consecutive_failures": 0,
-      "last_buyable": "2026-12-29T18:07:28.487002",
+      "last_buyable": "2026-12-29T23:34:16.120076",
       "last_error": null
     },
     "rocketcitytoys.com|SPECIAL2026V1|https://www.rocketcitytoys.com/products/dragon-ball-super-card-game-fusion-world-story-booster-01-st01": {
@@ -1114,7 +1114,7 @@
     },
     "mnacardz.com|SPECIAL2026V1|https://mnacardz.com/products/story-booster-01-booster-box-pack-st01": {
       "consecutive_unknown": 14,
-      "consecutive_failures": 95,
+      "consecutive_failures": 96,
       "last_buyable": "2026-11-18T19:08:28.059610",
       "last_error": "deep check failed"
     },
@@ -1133,7 +1133,7 @@
     "lecoindujeu.ca|SPECIAL2026V1|https://www.lecoindujeu.ca/products/story-booster-01-booster-box": {
       "consecutive_unknown": 0,
       "consecutive_failures": 0,
-      "last_buyable": "2026-12-29T18:09:24.269234",
+      "last_buyable": "2026-12-29T23:36:16.896118",
       "last_error": null
     },
     "loot-factory.com|SPECIAL2026V1|https://www.loot-factory.com/en/products/dragon-ball-super-card-game-fusion-world-booster-box-st01-story-booster-01": {
@@ -1144,18 +1144,18 @@
     },
     "bestbuy.com|SPECIAL2026V1|https://www.bestbuy.com/product/bandai-dragon-ball-super-fusion-world-trading-card-game-story-booster-01-booster-box-st013/J3GWRPWJLS": {
       "consecutive_unknown": 0,
-      "consecutive_failures": 176,
+      "consecutive_failures": 177,
       "last_buyable": null,
       "last_error": "deep check failed"
     },
     "jumpichiban.com|SPECIAL2026V1|https://jumpichiban.com/en-us/products/dragon-ball-super-card-game-fusion-world-story-booster-st01-box-or-booster": {
       "consecutive_unknown": 41,
-      "consecutive_failures": 94,
+      "consecutive_failures": 95,
       "last_buyable": "2026-11-10T07:27:59.145949",
       "last_error": "deep check failed"
     },
     "jtoys.com.au|SPECIAL2026V1|https://www.jtoys.com.au/product/dragon-ball-super-card-game-fusion-world-special-booster-box-vol-1-st01/": {
-      "consecutive_unknown": 0,
+      "consecutive_unknown": 1,
       "consecutive_failures": 0,
       "last_buyable": "2026-12-29T18:10:33.750015",
       "last_error": null
@@ -1169,13 +1169,13 @@
     "krakencollectibles.ca|SPECIAL2026V1|https://www.krakencollectibles.ca/product/dragon-ball-super-tcg-fusion-world-story-booster-st-01-/UZ7VH5PMDTNFEVPUUBKNPEEJ": {
       "consecutive_unknown": 0,
       "consecutive_failures": 0,
-      "last_buyable": "2026-12-29T18:11:21.097928",
+      "last_buyable": "2026-12-29T23:38:16.628187",
       "last_error": null
     },
     "flawlessvictory.ca|SPECIAL2026V1|https://www.flawlessvictory.ca/product-page/dragon-ball-fusion-world-story-booster-box-01-pre-order-max-1-box": {
       "consecutive_unknown": 0,
       "consecutive_failures": 0,
-      "last_buyable": "2026-12-29T18:11:44.193146",
+      "last_buyable": "2026-12-29T23:38:41.464273",
       "last_error": null
     },
     "leroidescartes.ca|SPECIAL2026V1|https://leroidescartes.ca/en/products/dragonball-fusionworld-st-01-story-booster-01-booster-box": {
